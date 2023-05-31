@@ -34,3 +34,19 @@ BRD | Part | Docs
 4188B |	EFR32MG24B220F1536IM48 |       [UG527](https://www.silabs.com/documents/public/user-guides/ug527-brd4188b-user-guide.pdf)
 4191A |	EFR32BG22C224F512IM40  |       [UG531](https://www.silabs.com/documents/public/user-guides/ug531-brd4191a-user-guide.pdf)
 4253A |	EFR32FG12P433F1024GL125|       [UG264](https://www.silabs.com/documents/public/user-guides/ug264-brd4253a.pdf)
+
+## Modules
+BRD    |       Device  |       User Guide
+---|---|---
+4304A  |       MGM12P32F1024GA |       [UG290](https://www.silabs.com/documents/public/user-guides/ug290-brd4304a-user-guide.pdf)
+4305A  |       BGM13S32F512GA  |       [UG346](https://www.silabs.com/documents/public/user-guides/ug346-brd4305a-user-guide.pdf)
+4305C  |       BGM13S22F512GA  |       [UG347](https://www.silabs.com/documents/public/user-guides/ug347-brd4305c-user-guide.pdf)
+4306A  |       BGM13P22F512GA  |       [UG338](https://www.silabs.com/documents/public/user-guides/ug338-brd4306a-user-guide.pdf)
+4306B  |       BGM13P32F512GA  |       [UG339](https://www.silabs.com/documents/public/user-guides/ug339-brd4306b-user-guide.pdf)
+4306C  |       MGM13P02F512GA  |       [UG340](https://www.silabs.com/documents/public/user-guides/ug340-brd4306c-user-guide.pdf)
+4308A  |       MGM210P032JIA2  |       [UG388](https://www.silabs.com/documents/public/user-guides/ug388-brd4308a-user-guide.pdf)
+4308B  |       MGM210P022JIA2  |       [UG389](https://www.silabs.com/documents/public/user-guides/ug389-brd4308b-user-guide.pdf)
+4310A  |       BGM220SC12WGA1  |       [UG433](https://www.silabs.com/documents/public/user-guides/ug433-brd4310a-user-guide.pdf)
+4311A  |       BGM220PC22HNA2  |       [UG432](https://www.silabs.com/documents/public/user-guides/ug432-brd4311a-user-guide.pdf)
+4316A  |       MGM240PB22VNA3  |       [UG528](https://www.silabs.com/documents/public/user-guides/ug528-brd4316a-user-guide.pdf)
+4317A  |       MGM240PB32VNA3  |       [UG529](https://www.silabs.com/documents/public/user-guides/ug529-brd4317a-user-guide.pdf)
