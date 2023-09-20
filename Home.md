@@ -3,3 +3,5 @@
 * [[External Links]]
 
 * [[Hardware Specific Code]]
+
+* [[Mini Simplicity Connector]]
